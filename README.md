@@ -13,8 +13,8 @@
 |---|---|---|
 | [Settle MB](https://github.com/hindbakal/settle-mb) | Offline checklist for newcomers to Manitoba, in EN, FR and AR | React Native, Expo, TypeScript |
 | [Portfolio](https://github.com/hindbakal/hindbakal.github.io) | This bilingual EN/FR personal site | HTML, CSS, JavaScript |
-| Stock desk _(in progress)_ | Desktop stock and purchase-order app for small shops | Tauri or Electron, React, SQLite |
-| Book a slot _(in progress)_ | Native appointment booking, built for Android and iOS | Kotlin, Jetpack Compose, SwiftUI |
+| [Stock Desk](https://github.com/hindbakal/stock-desk) | Bilingual EN/FR inventory and purchasing web app, with reorder alerts and CSV export | Laravel, PHP, MySQL |
+| Invoice Desk _(in progress)_ | Desktop app for bilingual invoices with GST and PST, offline, exported to PDF | Electron, TypeScript, SQLite |
 
 #### Find me
 
